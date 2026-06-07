@@ -30,7 +30,7 @@
   //     body  -> { initData, apiId, apiHash, session }
   //     reply -> { status: 'connected', label }
   // ───────────────────────────────────────────────────────────────────────
-  const API_BASE_URL = 'https://your-backend.example.com/api/userbot';
+  const API_BASE_URL = 'http://104.194.156.222:3000/api/userbot';
 
   const state = {
     apiId: '',
